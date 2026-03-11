@@ -1,0 +1,27 @@
+@font-face {
+    font-family: "valentina";
+    src: url("../font/valentina.ttf");
+}
+
+
+*{
+    font-family: "valentina";
+}
+
+.fondonav{
+    background-color: #674030;
+    
+}
+
+.textcolor{
+    color: aliceblue;
+    font-family: "valentina";
+}
+
+.textotamaño{
+    font-size: 50px;
+}
+
+h5{
+    align-items: center;
+}
